@@ -52,21 +52,16 @@
 
 
             
-    <div class="carousel">
-    <div class="carousel-track">
-      <img src="IMG_VillageHall1.jpeg" alt="Village Hall 1">
-      <img src="IMG_VillageHall2.jpeg" alt="Village Hall 2">
-      <img src="IMG_VillageHall3.jpg" alt="Village Hall 3">
-      <img src="IMG_VillageHall4.jpeg" alt="Village Hall 4">
-      <!-- Duplicate images for seamless looping -->
-      <img src="IMG_VillageHall1.jpeg" alt="Village Hall 1">
-      <img src="IMG_VillageHall2.jpeg" alt="Village Hall 2">
-      <img src="IMG_VillageHall3.jpg" alt="Village Hall 3">
-      <img src="IMG_VillageHall4.jpeg" alt="Village Hall 4">
+    <div class="carousel" role="region" aria-label="Wroxton Village Hall photo gallery" tabindex="0">
+    <button class="carousel-button carousel-button--previous" type="button" aria-label="Previous photo">‹</button>
+    <div class="carousel-viewport">
+      <img class="carousel-image" src="IMG_VillageHall1.jpeg" alt="Wroxton Village Hall, photo 1">
     </div>
+    <button class="carousel-button carousel-button--next" type="button" aria-label="Next photo">›</button>
+    <p class="carousel-status" aria-live="polite">Photo 1 of 4</p>
   </div>
 
-  <script src="slideshow.js"></script>
+  <script src="JS_VillageHallCarousel.js" defer></script>
 
 
 <section class="race-night">
