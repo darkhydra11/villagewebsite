@@ -82,7 +82,7 @@
 }
 
 @media (max-width: 600px) {
-  .hero-image { height: 340px; }
+  .hero-image { height: 420px; }
   .hero-text { width: calc(100% - 28px); padding: 17px 14px; }
   .topnav {
     flex-wrap: nowrap;
@@ -199,7 +199,7 @@ img, video, iframe {
   }
 }
 @media (max-width: 480px) {
-  .hero-image { height: 320px; }
+  .hero-image { height: 400px; }
   .hero-text { padding: 15px 12px; }
   .hero-text h1 { font-size: clamp(1.7rem, 8vw, 2.2rem) !important; }
   .container { padding: 17px 13px !important; }
