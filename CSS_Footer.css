@@ -1,0 +1,90 @@
+/* Shared Wroxton site footer */
+.site-footer {
+  margin-top: 64px;
+  padding: 34px 24px 18px;
+  color: #f5f7f5;
+  background: linear-gradient(135deg, #202421, #262726 62%, #1b201d);
+  border-top: 3px solid #39a86b;
+  font-family: Arial, sans-serif;
+}
+.site-footer__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr);
+  gap: 32px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 0 26px;
+}
+.site-footer__eyebrow {
+  margin: 0 0 8px;
+  color: #68c98b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-align: left;
+  text-transform: uppercase;
+}
+.site-footer__title {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: 21px;
+  font-weight: 700;
+  text-align: left;
+}
+.site-footer__description,
+.site-footer__contact-label,
+.site-footer__email-address {
+  margin: 0;
+  color: #c7d0ca;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: left;
+}
+.site-footer__contact-label {
+  margin-bottom: 10px;
+  color: #fff;
+  font-weight: 700;
+}
+.site-footer__email {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-bottom: 8px;
+  padding: 10px 16px;
+  border: 1px solid #55bd7e;
+  border-radius: 10px;
+  background: #236b43;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.site-footer__email:hover,
+.site-footer__email:focus-visible {
+  background: #2f8f5b;
+  outline: 3px solid #55bd7e66;
+  outline-offset: 2px;
+}
+.site-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px 24px;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding-top: 16px;
+  border-top: 1px solid #ffffff24;
+  color: #aeb9b1;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.site-footer__bottom span { text-align: left; }
+.site-footer__bottom a { color: #a9e0ba; text-decoration: none; }
+.site-footer__bottom a:hover { text-decoration: underline; }
+@media (max-width: 640px) {
+  .site-footer { margin-top: 42px; padding: 28px 18px 16px; }
+  .site-footer__inner { grid-template-columns: 1fr; gap: 20px; padding-bottom: 20px; }
+  .site-footer__bottom { flex-direction: column; gap: 7px; }
+}
