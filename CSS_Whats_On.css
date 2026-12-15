@@ -415,3 +415,52 @@ p {
 
 
 
+
+
+/* Tap-to-call booking button */
+.event-info .call-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  width: min(100%, 360px);
+  min-height: 50px;
+  box-sizing: border-box;
+  margin: 12px 0;
+  padding: 12px 18px;
+  border: 1px solid #55bd7e;
+  border-radius: 12px;
+  background: #236b43;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  -webkit-tap-highlight-color: rgba(85, 189, 126, 0.25);
+}
+
+.event-info .call-button strong {
+  color: #fff;
+  white-space: nowrap;
+  font-size: 1em;
+}
+
+.event-info .call-button:hover,
+.event-info .call-button:focus-visible {
+  background: #2f8f5b;
+  outline: 3px solid rgba(85, 189, 126, 0.35);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .event-info .call-button {
+    width: 100%;
+    max-width: none;
+    min-height: 52px;
+    padding: 12px;
+    gap: 3px 8px;
+    border-radius: 14px;
+  }
+}
