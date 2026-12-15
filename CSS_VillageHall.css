@@ -1542,3 +1542,213 @@ h3 {
   }
 
 }
+
+/* Reversible village hall page refresh. Deliberately excludes the Race Night section. */
+.carousel {
+  width: min(calc(100% - 40px), 1160px);
+  height: clamp(280px, 52vw, 560px);
+  margin: 28px auto 34px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: #1b1d1c;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-track img {
+  background: #1b1d1c;
+}
+
+#overview {
+  box-sizing: border-box;
+  width: min(calc(100% - 40px), 920px);
+  margin: 42px auto 28px;
+  padding: clamp(22px, 4vw, 36px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 4px solid #39a86b;
+  border-radius: 16px;
+  background: #262726;
+  color: #f4f5f3;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.75;
+  text-align: left;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+}
+
+.booking-banner {
+  box-sizing: border-box;
+  width: min(calc(100% - 40px), 920px);
+  margin: 30px auto 48px;
+  padding: 26px 20px;
+  border: 1px solid rgba(57, 168, 107, 0.45);
+  border-radius: 16px;
+  background: linear-gradient(135deg, #262726, #303330);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+
+.booking-banner p {
+  color: #f4f5f3;
+  line-height: 1.45;
+}
+
+.booking-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin-top: 5px;
+  padding: 11px 22px;
+  border: 1px solid #55bd7e;
+  border-radius: 12px;
+  background: #236b43;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.4;
+  animation: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+  -webkit-tap-highlight-color: rgba(85, 189, 126, 0.25);
+}
+
+.booking-button:hover,
+.booking-button:focus-visible {
+  background: #2f8f5b;
+  color: #fff;
+  transform: translateY(-2px);
+  outline: 3px solid rgba(85, 189, 126, 0.32);
+  outline-offset: 2px;
+}
+
+#committee-about {
+  box-sizing: border-box;
+  width: min(calc(100% - 40px), 1160px);
+  margin: 44px auto;
+  padding: clamp(22px, 4vw, 38px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  background: #262726;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.25);
+}
+
+#committee-about h2,
+.pricing h2 {
+  margin: 8px 0 24px;
+  color: #fff;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  letter-spacing: 0.04em;
+  text-decoration-color: #39a86b;
+  text-underline-offset: 8px;
+}
+
+.team-members {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  width: 100%;
+}
+
+.team-member {
+  box-sizing: border-box;
+  min-height: 118px;
+  flex-basis: auto;
+  max-width: none;
+  padding: 18px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  background: #323232;
+}
+
+.team-member-name {
+  margin: 0 0 8px;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.team-member-role {
+  margin: 0;
+  color: #c6cec8;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.pricing {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  width: min(calc(100% - 40px), 1160px);
+  margin: 44px auto;
+  padding: clamp(22px, 4vw, 38px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  background: #262726;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.25);
+}
+
+.pricing > .icon,
+.pricing > h2 {
+  grid-column: 1 / -1;
+}
+
+.pricing > .icon {
+  justify-self: center;
+}
+
+.pricing .option {
+  box-sizing: border-box;
+  min-width: 0;
+  flex-basis: auto;
+  padding: 20px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  background: #323232;
+}
+
+.pricing .optionname {
+  margin: 0;
+  color: #f4f5f3;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.pricing .optionprice {
+  margin: 10px 0 0;
+  color: #9addb1;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .carousel {
+    width: calc(100% - 24px);
+    height: 38vh;
+    min-height: 240px;
+    max-height: 380px;
+    margin: 18px auto 26px;
+    border-radius: 14px;
+  }
+
+  #overview,
+  .booking-banner,
+  #committee-about,
+  .pricing {
+    width: calc(100% - 24px);
+  }
+
+  #overview { margin: 30px auto 22px; }
+  .booking-banner { margin: 22px auto 34px; padding: 22px 16px; }
+  #committee-about,
+  .pricing { margin: 32px auto; }
+  .team-members { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .team-member { min-height: 132px; padding: 15px 12px; }
+  .pricing { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 400px) {
+  .team-members { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track { animation: none; }
+  .booking-button { transition: none; }
+}
