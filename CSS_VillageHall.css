@@ -1752,3 +1752,37 @@ h3 {
   .carousel-track { animation: none; }
   .booking-button { transition: none; }
 }
+
+
+/* Correct the hall photo carousel loop: the second half duplicates the first. */
+.carousel-track {
+  width: max-content;
+  will-change: transform;
+  animation: villageHallCarouselLoop 44s linear infinite;
+}
+
+.carousel-track img {
+  flex: 0 0 auto;
+  max-width: 88vw;
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+@keyframes villageHallCarouselLoop {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (hover: hover) {
+  .carousel:hover .carousel-track { animation-play-state: paused; }
+}
+
+@media (max-width: 600px) {
+  .carousel { height: 38vh; min-height: 240px; max-height: 380px; }
+  .carousel-track img { max-width: 88vw; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track { animation: none; }
+}
