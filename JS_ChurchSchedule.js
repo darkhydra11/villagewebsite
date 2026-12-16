@@ -1,8 +1,28 @@
 const scheduleData = [
-
-
-
-
+    {
+        date: '2026-12-20',
+        services: [
+            {
+                location: 'All-Saints Church',
+                time: '6:30pm',
+                typeofservice: 'Traditional Carol Service, with the Christmas greetings tree and refreshments afterwards',
+                contact: '',
+                organist: ''
+            }
+        ]
+    },
+    {
+        date: '2026-12-24',
+        services: [
+            {
+                location: 'All-Saints Church',
+                time: '11:30pm',
+                typeofservice: 'Midnight Communion Service. Donations will be split between Young Minds and the Make-A-Wish Foundation',
+                contact: '',
+                organist: ''
+            }
+        ]
+    }
 ];
 
 function formatDate(date) {
