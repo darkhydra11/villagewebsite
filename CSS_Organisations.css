@@ -170,3 +170,9 @@ body {
         scroll-behavior: auto;
     }
 }
+
+@media (max-width: 650px) {
+    .container {
+        margin-top: 12px;
+    }
+}
