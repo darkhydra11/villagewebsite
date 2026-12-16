@@ -8,6 +8,15 @@ body {
     font-family: Arial, sans-serif;
 }
 
+
+.hero-image {
+    background-image: linear-gradient(rgba(255, 255, 255, 0), #262726), url("IMG_Hero_Image.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
 .container {
     box-sizing: border-box;
     width: min(100% - 32px, 1240px);
