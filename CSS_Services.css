@@ -256,3 +256,39 @@ body {
         transition: none;
     }
 }
+
+/* On phones, place the weather forecast before the page title within the hero. */
+@media (max-width: 600px) {
+    body .hero-image {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 10px;
+        height: auto;
+        min-height: 420px;
+        padding: 12px 0 18px;
+    }
+
+    body .hero-image > .weatherwidget-io {
+        position: relative;
+        order: 1;
+        display: block;
+        flex: 0 0 auto;
+        width: calc(100% - 24px);
+        min-height: 96px;
+        margin: 0 auto;
+    }
+
+    body .hero-image > .hero-text {
+        position: relative;
+        top: auto;
+        left: auto;
+        order: 2;
+        flex: 0 0 auto;
+        width: calc(100% - 28px);
+        margin: 0 auto;
+        transform: none;
+    }
+}
