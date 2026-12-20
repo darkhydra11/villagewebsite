@@ -473,3 +473,12 @@ p {
   max-height: none;
   object-fit: contain;
 }
+
+/* Keep event posters fully visible at every viewport size. */
+.event img.event-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}

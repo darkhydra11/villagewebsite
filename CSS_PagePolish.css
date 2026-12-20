@@ -212,3 +212,171 @@ img, video, iframe {
     border-radius: 13px;
   }
 }
+
+/* Tablet layouts across the main village pages. */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .hero-image {
+    height: clamp(400px, 48vw, 500px);
+  }
+
+  .hero-text {
+    width: min(calc(100% - 40px), 780px);
+    padding: clamp(20px, 3vw, 28px);
+  }
+
+  .topnav {
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow: visible;
+    padding: 8px 16px;
+  }
+
+  .topnav a {
+    min-height: 44px;
+    white-space: normal;
+  }
+
+  .container,
+  .news-container,
+  .history-container,
+  .newspaper,
+  .events,
+  .newspaper-layout,
+  .localbusinesses,
+  .churches,
+  .waste-collection-section {
+    box-sizing: border-box;
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .events,
+  .newspaper-layout,
+  .localbusinesses {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .churches {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .churches .church {
+    box-sizing: border-box;
+    width: auto;
+    margin: 0;
+  }
+
+  .quick-news {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    width: calc(100% - 40px);
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .quick-news .news-column,
+  .quick-news .events-column {
+    box-sizing: border-box;
+    width: auto;
+    min-width: 0;
+  }
+
+  #schedule-container,
+  #home-schedule-container {
+    box-sizing: border-box;
+    width: min(calc(100% - 40px), 780px);
+  }
+
+  .fade-in-table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Phone layouts across the main village pages. */
+@media (max-width: 600px) {
+  .hero-image {
+    height: 420px;
+  }
+
+  .hero-text {
+    width: calc(100% - 28px);
+  }
+
+  .container,
+  .news-container,
+  .history-container,
+  .newspaper,
+  .events,
+  .newspaper-layout,
+  .localbusinesses,
+  .churches,
+  .waste-collection-section,
+  .quick-news {
+    width: calc(100% - 24px);
+    max-width: 100%;
+  }
+
+  .events,
+  .newspaper-layout,
+  .localbusinesses,
+  .churches,
+  .quick-news {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .churches .church {
+    width: auto;
+    margin: 0;
+  }
+
+  .event,
+  .news-item,
+  .church,
+  .card,
+  .club,
+  .announcement-card,
+  .council-update {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .event img.event-image {
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+  }
+
+  .quick-news .news-column,
+  .quick-news .events-column {
+    width: auto;
+    min-width: 0;
+  }
+
+  .weatherwidget-io,
+  iframe,
+  video {
+    max-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
