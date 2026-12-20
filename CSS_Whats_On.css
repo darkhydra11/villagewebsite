@@ -464,3 +464,12 @@ p {
     border-radius: 14px;
   }
 }
+
+/* Keep the Pilates poster uncropped and at its natural aspect ratio. */
+.event img.pilates-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
