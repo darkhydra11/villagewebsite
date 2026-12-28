@@ -1,4 +1,27 @@
 const scheduleData = [
+    {
+        date: '2027-01-10',
+        services: [
+            {
+                location: 'Wroxton',
+                time: '9:45am',
+                typeofservice: 'Holy Communion',
+                contact: 'Alicia'
+            }
+        ]
+    },
+    {
+        date: '2027-01-24',
+        services: [
+            {
+                location: 'Wroxton',
+                time: '9:45am',
+                typeofservice: 'Village Service',
+                contact: 'Alicia / Isaac',
+                organist: 'Keith'
+            }
+        ]
+    }
 ];
 
 function formatDate(date) {
